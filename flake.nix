@@ -101,6 +101,11 @@
         description = "A simple Go package";
       };
 
+      caddy-module = {
+        path = ./caddy-module;
+        description = "A simple Caddy module";
+      };
+
       empty = {
         path = ./empty;
         description = "A flake with no outputs";
